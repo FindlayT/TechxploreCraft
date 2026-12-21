@@ -805,6 +805,8 @@
 	clearStaleSyncedData = true
 	#Hand the armour models the same resource location every time they ask for their model, texture or animation file instead of building and validating a new one on every draw. Client.
 	reuseArmorModelLocations = true
+	#Hand out one shared empty spell data for mobs that can't cast, instead of building a new one every time a render layer asks (every mob in view, every frame).
+	shareEmptySyncedData = true
 
 #L2 Archery patches.
 [l2archery]
@@ -1330,3 +1332,23 @@
 [eternalstarlight]
 	#Its accessory layers ask every humanoid mob's armor for accessories each frame. Armor without the accessories component gets its empty answer without building a stream.
 	skipPlainAccessoryStacks = true
+
+#Cognition patches.
+[cognition]
+	#Skip Cognition's tooltip work for items from other mods (it built and resolved a translated description and polled the shift keys for every item).
+	skipForeignTooltipScan = true
+	#Remember which block each block becomes when bibliophage infects it, instead of testing every infecting recipe each time it spreads. Thrown away when recipes reload.
+	cacheInfectingRecipes = true
+	#Don't spread bibliophage on the client; the server sends the result anyway.
+	skipClientInfection = true
+	#Experience fountains and obelisks find nearby players from the player list instead of the entity sections. Same players.
+	leanPlayerScan = true
+
+#Snuffles patches.
+[snuffles]
+	#A sheared Snuffle only regrows its fluff on the server. The client never gets the regrow timer, so it showed the fluff back right away.
+	serverSideFluffRegrow = true
+	#Frosty fluff carpets test the entity walking on them directly instead of collecting every entity in their touch box.
+	leanCarpetTouchCheck = true
+	#Reuse the Snuffle model's list of body parts instead of building it for every Snuffle drawn.
+	cacheModelParts = true
