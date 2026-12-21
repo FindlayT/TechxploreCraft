@@ -1,0 +1,27 @@
+# Block everything at the top level
+/*
+
+# Allow only the pack files
+!/.gitignore
+!/.github/
+!/README.md
+!/CHANGELOG.md
+!/LICENSE
+!/manifest.json
+!/modlist.html
+!/config/
+!/defaultconfigs/
+!/moonlight-global-datapacks/
+
+# Personal files
+/config/jei/world/
+
+# Backups and temporary files
+*.bak
+*.bak[0-9]*
+*.backup
+*_backup_*
+*.old
+*.orig
+*.tmp
+*~
