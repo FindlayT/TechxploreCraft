@@ -1,0 +1,133 @@
+["Natural Generating Features"]
+	#Enable or Disable Kopje Trees from naturally spawning (True by default)
+	"Spawn Kopje Trees" = true
+	#Enable or Disable Termite Mounds from naturally spawning (True by default)
+	"Spawn Termite Mounds" = true
+
+["Animal Behavior Tweaks"]
+	#(True by default) Enable or Disable Predator animals hunting others or from attacking the player (Keep in mind some features are reliant on this being enabeled.)
+	"Predators Hunt & Fight Players" = true
+	#(True by default) Enable or Disable Jellies from stinging the player
+	"Jellies Sting" = true
+	#(True by default) Enable or Disable Fire Salamander Poison
+	"Fire Salamander Poison" = true
+
+["Spawn Land Animals"]
+	#(True by default)
+	"Spawn Pallas's Cat" = true
+	#(True by default) 
+	"Spawn Asian Leopard Cat" = true
+	#(True by default)
+	"Spawn Southern Patas Monkey" = true
+	#(True by default)
+	"Spawn Spoonbill" = true
+	#(True by default)
+	"Spawn Cape Buffalo" = true
+	#(True by default)
+	"Spawn Headlight Beetle" = true
+	#(True by default)
+	"Spawn Attenborough's Echidna" = true
+	#(True by default)
+	"Spawn Yellow-eye Penguin" = true
+	#(True by default)
+	"Spawn Northern Rockhopper" = true
+	#(True by default)
+	"Spawn Chinstrap Penguin" = true
+	#(True by default)
+	"Spawn Gentoo Penguin" = true
+	#(True by default)
+	"Spawn Chacoan Peccary" = true
+	#(True by default)
+	"Spawn Pink Land Iguana" = true
+	#(True by default)
+	"Spawn South Island Takahe" = true
+	#(True by default)
+	"Spawn California Quail" = true
+	#(True by default)
+	"Spawn Helmeted Guineafowl" = true
+	#(True by default)
+	"Spawn Marabou Stork" = true
+	#(True by default)
+	"Spawn Pink Velvet Worm" = true
+	#(True by default)
+	"Spawn Giant Muntjac" = true
+	#(True by default)
+	"Spawn Mexican Rosy Boa" = true
+	#(True by default)
+	"Spawn Bush Dog" = true
+	#(True by default)
+	"Spawn Binturong" = true
+	#(True by default)
+	"Spawn Fire Salamander" = true
+	#(True by default)
+	"Spawn Burrowing Owl" = true
+	#(True by default)
+	"Spawn Yangtze Softshell" = true
+	#(True by default)
+	"Spawn Marsupial Mole" = true
+	#(True by default)
+	"Spawn Uakari Monkey" = true
+	#(True by default)
+	"Spawn Tricolor Hognose" = true
+	#(True by default)
+	"Spawn Rock Ptarmigan" = true
+	#(True by default)
+	"Spawn Rock Hyrax" = true
+	#(True by default)
+	"Spawn Impalla" = true
+	#(True by default)
+	"Spawn Klipspringer" = true
+	#(True by default)
+	"Spawn Tibetan Fox" = true
+	#(True by default)
+	"Spawn Matschie's Tree Kangaroo" = true
+	#(True by default)
+	"Spawn Candy Cane Snail" = true
+	#(True by default)
+	"Spawn Pancake Tortoise" = true
+	#(True by default)
+	"Spawn Viscacha" = true
+	#(True by default
+	"Spawn Emerald Toucanet" = true
+	#(True by default)
+	"Spawn Chuckwalla" = true
+	#(True by default)
+	"Spawn Indian Bullfrog" = true
+	#(True by default)
+	"Spawn Serval" = true
+	#(True by default)
+	"Spawn Sumatran Rhino" = true
+	#(True by default) 
+	"Spawn Clouded Leopard" = true
+	#(True by default) 
+	"Spawn Red & Rufous Sengi" = true
+
+["Spawn Aquatic Animals"]
+	#(True by default)
+	"Spawn Oceanic Manta Ray" = true
+	#(True by default)
+	"Spawn Bowmouth Guitarfish" = true
+	#(True by default)
+	"Spawn Ocellate River Rays" = true
+	#(True by default)
+	"Spawn Goblin Shark" = true
+	#(True by default)
+	"Spawn Bonnethead Shark" = true
+	#(True by default)
+	"Spawn Psychedelic Jelly" = true
+	#(True by default) 
+	"Spawn Upside-down Jelly" = true
+	#(True by default)
+	"Spawn Agazzi's Cichlids" = true
+	#(True by default) 
+	"Spawn Fly River Turtle" = true
+	#(True by default) 
+	"Spawn Dwarf Sperm Whale" = true
+	#(True by default) 
+	"Spawn Peacock Bass" = true
+	#(True by default)
+	"Spawn Clown Loach" = true
+	#(True by default) 
+	"Spawn Vaquita" = true
+	#(True by default) 
+	"Spawn Totoaba" = true

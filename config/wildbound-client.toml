@@ -1,0 +1,59 @@
+#Global strength of Wildbound camera shakes, including forge attacks, umbrella impacts and trade reactions. Zero disables them.
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+cameraShakeStrength = 1.0
+#Dressing-room background. RANDOM_COLOR chooses a new palette each time the wardrobe opens.
+#Allowed Values: RANDOM_COLOR, FIXED_COLOR, HOUSE, LOFT, GARDEN
+wardrobeBackground = "RANDOM_COLOR"
+#Custom dressing-room color, stored as an RGB integer (0x000000 to 0xFFFFFF).
+# Default: 4944501
+# Range: 0 ~ 16777215
+wardrobeColor = 4944501
+#Enables custom aerial freefall for this player. Change this in the Wildbound settings menu.
+customSkyfall = true
+#Simplifies zipline cables, sticky-rope tethers and pulley chains to reduce rendering cost.
+#Does not change cable paths, collisions or transport behaviour.
+simplifiedRopes = false
+#Reduces decorative storm snow, night-sky stars and aurora detail for slower PCs.
+#Does not change weather danger, fog, lighting, sounds, residents or gameplay.
+lightweightVisuals = false
+#Adds sunlight-driven ambient lighting inside buried villages.
+#Set this to false to restore the previous vanilla underground lighting.
+buriedVillageSolarLighting = true
+#Brightness multiplier for buried-village solar lighting.
+# Default: 1.0
+# Range: 0.0 ~ 2.0
+buriedVillageSolarLightingStrength = 1.0
+#Shows subtle illuminated dust and snow motes inside buried villages.
+buriedVillageSolarParticles = true
+#Adds a restrained time-of-day tint to underground fog.
+buriedVillageAtmosphericFog = true
+#Carries muffled wind, drifting snow and subtle pressure tremors
+#from surface snowstorms into buried villages.
+buriedVillageStormAmbience = true
+#Enables Wildbound' biome-aware night sky, enhanced stars and celestial phenomena.
+#The effect is client-side and only replaces visual ambience in the Overworld.
+enhancedNightSky = true
+#Overall strength of the enhanced night-sky colors and celestial effects.
+# Default: 1.0
+# Range: 0.0 ~ 1.5
+nightSkyIntensity = 1.0
+#Shows flowing auroras, strongest in cold and mountainous biomes.
+nightSkyAuroras = true
+#Shows occasional deterministic shooting stars during clear nights.
+nightSkyShootingStars = true
+#Adds a restrained cinematic camera motion during freefall tricks.
+#Disable this option if rotational camera movement is uncomfortable.
+skyfallTrickCamera = true
+#Strength of the cinematic freefall-trick camera motion.
+# Default: 0.65
+# Range: 0.0 ~ 1.5
+skyfallTrickCameraStrength = 0.65
+#Plays subtle directional whooshes during freefall tricks.
+skyfallTrickSounds = true
+#Shows the personal atlas minimap inside recorded map coverage. Toggle with N.
+atlasMinimap = false
+#Atlas minimap width in GUI pixels. Adjust in Wildbound settings or with + / - while playing.
+# Default: 112
+# Range: 64 ~ 224
+atlasMinimapSize = 112

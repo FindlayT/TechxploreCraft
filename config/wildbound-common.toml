@@ -1,0 +1,58 @@
+#Enables Wildbound's snowstorms and blizzards, including convoy squalls.
+stormsEnabled = true
+#Allows storm wind to push players, mounts, creatures and dropped items.
+stormWindPush = true
+#Locks inventory slots as frost accumulates.
+frozenInventorySlots = true
+#Storms freeze compatible foods on the ground and in player inventories.
+stormFoodFreeze = true
+#Enables freezing of the hunger bar after eating frozen food or getting brain freeze.
+frozenHunger = true
+#Selects a snowstorm or blizzard during some vanilla Overworld precipitation fronts.
+#Effects remain limited to snowy biomes. Respects doWeatherCycle; manual commands remain available.
+naturalStorms = true
+#Chance per precipitation front, not per player or per tick. Natural storms last 5-10 minutes at most.
+# Default: 0.6
+# Range: 0.0 ~ 1.0
+naturalStormChance = 0.6
+#Fraction of natural storms that are blizzards; the rest are milder snowstorms.
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+naturalBlizzardShare = 0.2
+#AUTO leaves cold damage to Cold Sweat or Legendary Survival Overhaul when present.
+#WILDBOUND applies Wildbound's direct blizzard damage. EXTERNAL disables it.
+#Storms, frost buildup, wind, food and slots are independent of this setting.
+#Allowed Values: AUTO, WILDBOUND, EXTERNAL
+blizzardTemperature = "AUTO"
+#Creates regional procedural monster camps in newly explored Overworld terrain.
+#Placement is incremental, requires already loaded chunks and never respawns guards or loot.
+monsterCamps = true
+#Creates groups of 3-5 mounted pillagers, sometimes replacing 1-2 with hostile spear goblins.
+#Patrols appear once, only in newly generated Overworld chunks.
+#No structure, recurring spawn or replacement after death. Existing patrols remain when disabled.
+mountedPillagerPatrols = true
+#Enables the complete buried-village solar system.
+#Set this to false and restart to restore vanilla underground lighting.
+#The original central fountain is used regardless of this setting.
+buriedVillageSolarSystem = true
+#Conceals some natural cave entrances in snowy biomes and enriches their nearby ore veins once.
+buriedCaves = true
+#Generates persistent snow tracks towards buried caves, igloos, snowy villages and outposts.
+structureSnowTrails = true
+#Chance for an unopened single vanilla structure chest in a newly generated chunk to become a relic chest.
+#Among replacements: 70% copper, 25% iron, 5% gold. Existing chunks and player storage are left intact.
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+relicChestReplacementChance = 0.05
+#Coins per Common component extracted at the forge; returned components are never destroyed.
+# Default: 2
+# Range: 1 ~ 10000
+forgeExtractionCommon = 2
+#Coins per Uncommon component extracted. Must exceed the effective Common price.
+# Default: 5
+# Range: 1 ~ 10000
+forgeExtractionUncommon = 5
+#Coins per Rare component extracted. Must exceed the effective Uncommon price.
+# Default: 12
+# Range: 1 ~ 10000
+forgeExtractionRare = 12
