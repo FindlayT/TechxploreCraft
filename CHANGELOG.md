@@ -3,7 +3,7 @@
 ## 0.1.4
 
 ### Added
-
+- crash assistant
 
 ### Updated
 
