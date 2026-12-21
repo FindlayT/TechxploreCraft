@@ -6,7 +6,21 @@
 - crash assistant
 
 ### Updated
-
+- almost unified
+- collections of optimizations neo
+- lootr
+- mekanism
+- mekanism generators
+- mekanism tools
+- mezzconfig
+- sable
+- sodium
+- sodium extra
+- sodium/embeddium dynamic lights
+- sodium/embeddium options api
+- sophisticated core
+- supermartijn642's core lib
+- supplementaties
 
 ## 0.1.3
 - first version tracked on GitHub
