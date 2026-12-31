@@ -2,6 +2,9 @@
 
 ## 0.1.5
 
+### Notes
+- Your corpse can no longer be looted by other players
+
 ### Added
 - aeinfinitybooster
 
