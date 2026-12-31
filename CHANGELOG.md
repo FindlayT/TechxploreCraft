@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.1.5
+
+### Updated
+- alltheleaks
+- almost unified
+- collections of optimizations neo
+- connected glass
+- create deco
+- distant horizons
+- farmers delight
+- ftb ultimine
+- fusion
+- immediatelyfast
+- jade
+- modernfix
+- moonlight
+- quark
+- sodium/embeddium options api
+- sophisticated backpacks
+- sophisticated core
+- supermartijn642's core lib
+- supplementaries
+- wildbound
+
 ## 0.1.4
 
 ### Added
