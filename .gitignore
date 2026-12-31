@@ -17,6 +17,7 @@
 /config/jei/world/
 /config/spark/activity.json
 /config/spark/tmp*/
+/config/sodium-fingerprint.json
 
 # Backups and temporary files
 *.bak
