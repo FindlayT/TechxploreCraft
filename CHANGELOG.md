@@ -9,6 +9,7 @@
 ### Added
 - aeinfinitybooster
 - no report button
+- open parties and claims
 
 ### Updated
 - alltheleaks

@@ -746,6 +746,14 @@
     "curseForgeHash": 960990942,
     "modrinthHash": "420b3a234d8f83fa6b24d8dd26333b6256af7911"
   },
+  "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar": {
+    "jarName": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+    "modId": "openpartiesandclaims",
+    "name": "Open Parties and Claims",
+    "version": "0.34.1",
+    "curseForgeHash": 1862967730,
+    "modrinthHash": "2173577940e069adf64fec02748a991a63bc0f98"
+  },
   "pipez-neoforge-1.21.1-1.2.31.jar": {
     "jarName": "pipez-neoforge-1.21.1-1.2.31.jar",
     "modId": "pipez",
