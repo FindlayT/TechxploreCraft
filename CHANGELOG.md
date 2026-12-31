@@ -4,6 +4,7 @@
 
 ### Notes
 - Your corpse can no longer be looted by other players
+- You can no longer open backpacks being worn by other players
 
 ### Added
 - aeinfinitybooster
