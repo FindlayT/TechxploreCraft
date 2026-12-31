@@ -1261,6 +1261,8 @@
 	stripeLookupMemo = true
 	#Stone stripes read the biome of every block they walk; read it once per 4x4x4 biome cell. Same stripes. Server, world generation.
 	stripeQuartBiome = true
+	#Stone stripes: every stripe feature reads the same warped cellular noise, so compute it once per block per chunk and share it, and check a feature's height filter before its noise. Same stripes.
+	shareStripeNoise = true
 
 #Perception patches (client).
 [perception]
@@ -1312,11 +1314,15 @@
 [moreculling]
 	#Keep each block state's "can't cull against" answer per side instead of checking the "don't cull" block tag for every face meshed. Answers are thrown away when tags or the world renderer reload. Same culling.
 	cacheCantCull = true
+	#Keep More Culling's face test answers (two block states and a side) in a small per-thread table instead of its shared map, which builds a key and reorders itself on every face meshed. Same culling.
+	cacheFaces = true
 
 #Continuity patches (client).
 [continuity]
 	#Continuity's connected and emissive texture passes make a thread-safe random for every block they mesh. Give them vanilla's single-threaded one, which runs the same generator. Same models.
 	plainRandom = true
+	#Emissive textures: check a block model's textures for an emissive one before copying all its quads, and skip the work for models without any (almost all of them). Same models.
+	skipPlainEmissive = true
 
 #Iris patches (client).
 [iris]

@@ -57,3 +57,5 @@ atlasMinimap = false
 # Default: 112
 # Range: 64 ~ 224
 atlasMinimapSize = 112
+#Raise arms against the wind in first and third person. Disable for hand animation mods.
+stormArmAnimation = true
