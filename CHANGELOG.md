@@ -8,6 +8,7 @@
 
 ### Added
 - aeinfinitybooster
+- no report button
 
 ### Updated
 - alltheleaks

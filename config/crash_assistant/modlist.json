@@ -730,6 +730,14 @@
     "curseForgeHash": 481214072,
     "modrinthHash": "7cf40ec774392823e709da7659a6d4a5a04c8c9d"
   },
+  "no-report-button-neoforge-1.6.1.jar": {
+    "jarName": "no-report-button-neoforge-1.6.1.jar",
+    "modId": "noreportbutton",
+    "name": "No Report Button",
+    "version": "1.6.1",
+    "curseForgeHash": 528057630,
+    "modrinthHash": "f4e46d74b524c3147994e173f92c0336f24143f6"
+  },
   "noisium-neoforge-2.7.0+mc1.21-1.21.1.jar": {
     "jarName": "noisium-neoforge-2.7.0+mc1.21-1.21.1.jar",
     "modId": "noisium",
