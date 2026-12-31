@@ -29,6 +29,14 @@
     "curseForgeHash": 3200472145,
     "modrinthHash": "2c6950e74b01478d5f208dc97ab851880cb26f52"
   },
+  "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar": {
+    "jarName": "aeinfinitybooster-neoforge-2.1.2-mc1.21.1.jar",
+    "modId": "aeinfinitybooster",
+    "name": "AEInfinityBooster",
+    "version": "2.1.2",
+    "curseForgeHash": 1834521170,
+    "modrinthHash": "8a4ba3b0cb8fedb499aa32f63d9e31077c934401"
+  },
   "alex-mobs-tweaks-omni-1.3.12.jar": {
     "jarName": "alex-mobs-tweaks-omni-1.3.12.jar",
     "modId": "amt",
